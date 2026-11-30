@@ -13,9 +13,17 @@ const certifications = [
   {
     title: 'Database Management System',
     issuer: 'NPTEL (National Programme on Technology Enhanced Learning)',
-    date: 'September 2025',
+    date: 'NPTEL Certified',
     description:
       'Rigorous academic certification covering relational algebra, SQL queries, indexing, normalization, transaction management, and concurrency control.',
+    badge: 'National Certification',
+  },
+  {
+    title: 'Cloud Computing',
+    issuer: 'NPTEL (National Programme on Technology Enhanced Learning)',
+    date: 'NPTEL Certified',
+    description:
+      'Comprehensive academic certification covering cloud service models (IaaS, PaaS, SaaS), virtualization, cloud architecture, resource management, and distributed cloud security.',
     badge: 'National Certification',
   },
   {

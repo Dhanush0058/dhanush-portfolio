@@ -13,6 +13,14 @@ interface Achievement {
 
 const achievements: Achievement[] = [
   {
+    title: '1st Prize at MVSR VYOM 36-Hour Hackathon',
+    badge: '1st Place Winner',
+    event: 'MVSR Engineering College • VYOM Hackathon',
+    description:
+      'Won first place in the AI & Software domain at the 36-hour VYOM Hackathon for building Space OS.',
+    icon: Trophy,
+  },
+  {
     title: '1st Prize at KG Reddy 36-Hour Hackathon',
     badge: '1st Place Winner',
     event: 'KG Reddy College of Engineering & Technology • Brainovision',
